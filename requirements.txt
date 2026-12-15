@@ -1,0 +1,9 @@
+torch
+numpy
+pandas
+scikit-learn
+streamlit
+plotly
+requests
+matplotlib
+seaborn
